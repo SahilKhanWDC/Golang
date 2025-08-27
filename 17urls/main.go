@@ -11,7 +11,7 @@ func main() {
 	fmt.Println("welcome to the urls in Go")
 	fmt.Println(myurl)
 
-	result , _ := url.Parse(myurl)
+	result , _ := url.Parse(myurl) 	
 	fmt.Println(result.Scheme)
 	fmt.Println(result.Host)
 	fmt.Println(result.Path)
